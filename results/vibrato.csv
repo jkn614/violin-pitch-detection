@@ -1,0 +1,10 @@
+frame_len,method,median_abs_cents,wrong_note_rate
+1024,FFT peak,2.36,0.0
+1024,Autocorrelation,0.38,0.0
+1024,YIN,1.3,0.0
+2048,FFT peak,0.46,0.0
+2048,Autocorrelation,0.2,0.0
+2048,YIN,1.29,0.0
+4096,FFT peak,4.89,0.0
+4096,Autocorrelation,0.42,0.0
+4096,YIN,1.18,0.0

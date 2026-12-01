@@ -1,0 +1,19 @@
+snr_db,method,median_abs_cents,wrong_note_rate,octave_error_rate
+40,FFT peak,1.11,0.0,0.0
+20,FFT peak,1.01,0.0,0.0
+10,FFT peak,1.19,0.0,0.0
+5,FFT peak,1.43,0.0,0.0
+0,FFT peak,2.03,0.0,0.0
+-5,FFT peak,3.07,0.0,0.0
+40,Autocorrelation,0.21,0.0,0.0
+20,Autocorrelation,0.21,0.0,0.0
+10,Autocorrelation,0.81,0.0,0.0
+5,Autocorrelation,2.13,0.0,0.0
+0,Autocorrelation,6.72,0.024,0.024
+-5,Autocorrelation,16.86,0.125,0.119
+40,YIN,0.04,0.0,0.0
+20,YIN,0.13,0.0,0.0
+10,YIN,1.01,0.006,0.006
+5,YIN,4.58,0.238,0.238
+0,YIN,10.44,0.268,0.268
+-5,YIN,21.9,0.244,0.232

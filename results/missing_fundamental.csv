@@ -1,0 +1,13 @@
+note,freq_hz,method,median_estimate_hz,median_ratio_to_true,wrong_note_rate
+G3,196.0,FFT peak,392.3,2.002,1.0
+G3,196.0,Autocorrelation,195.99,1.0,0.0
+G3,196.0,YIN,196.0,1.0,0.0
+D4,293.66,FFT peak,587.67,2.001,1.0
+D4,293.66,Autocorrelation,293.65,1.0,0.0
+D4,293.66,YIN,293.67,1.0,0.0
+A4,440.0,FFT peak,879.78,1.999,1.0
+A4,440.0,Autocorrelation,440.01,1.0,0.0
+A4,440.0,YIN,440.02,1.0,0.0
+E5,659.26,FFT peak,1318.84,2.0,1.0
+E5,659.26,Autocorrelation,659.2,1.0,0.0
+E5,659.26,YIN,659.21,1.0,0.0

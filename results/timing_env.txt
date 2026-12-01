@@ -1,0 +1,1 @@
+python 3.13.18, numpy 2.5.3, Linux x86_64, x86_64
