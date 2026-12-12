@@ -20,8 +20,9 @@ Python 3.10 이상.
 pip install -r requirements.txt
 python -m unittest                         # 세 방식이 기본 음을 맞히는지 테스트
 python -m experiments.run_synthetic        # 인공 신호 실험 7개 -> results/*.csv, figures/*.png
-python -m experiments.run_recordings       # 녹음 실험 -> results/recordings.csv, figures/8_recordings.png
+python -m experiments.run_recording_session  # 바이올린 앱 녹음 실험 -> results/recording_session.csv, figures/10_recording.png
 python -m experiments.make_listening_test  # 귀로 듣는 음 경계 실험용 소리 -> listening/
+python -m experiments.analyze_listening    # 청취 실험 답안 분석 -> results/listening.csv, figures/9_listening.png
 ```
 
 실험 하나만 돌리려면 `python -m experiments.run_synthetic notes` 처럼 이름을 붙인다
@@ -37,7 +38,7 @@ pitch/signals.py        인공 신호 만들기, 센트 계산
 pitch/audio.py          녹음 파일 읽기/쓰기
 experiments/            실험 스크립트
 tests/                  단위 테스트
-data/recordings/        직접 녹음한 바이올린 소리, tuning.txt(튜너 기준 A4)
+data/recordings/        바이올린 앱 녹음(session.m4a), 친 음 순서(session_notes.txt), 기준 A4(tuning.txt)
 results/                실험 결과 CSV
 figures/                그래프
 listening/              청취 실험 소리, 답안지, 정답
@@ -54,7 +55,8 @@ listening/              청취 실험 소리, 답안지, 정답
 | 5 | 음과 음 사이 경계 | A4에서 A#4까지 5센트씩 |
 | 6 | 사라진 기본음 | 기본음 세기 1 → 0 |
 | 7 | 비브라토 | ±25센트, 5.5Hz |
-| 8 | 직접 녹음한 바이올린 | 개방현, 음계, 비브라토 |
+| 8 | 청취 실험 (절대음감) | 실험 5와 같은 소리 21개를 무작위 순서로 듣고 음 이름 적기 |
+| 9 | 바이올린 앱 녹음 | 휴대폰 앱(Real Violin Solo) 소리를 녹음한 개방현 4개 + A현 음계 8개 |
 
 정확도는 센트로 잰다: 1200 × log2(측정값 / 정답). 반음 = 100센트.
 50센트를 넘으면 다른 음 이름으로 읽은 것(음 이름 오류), 600센트를 넘으면 옥타브·배음 수준의 큰 오류로 센다.
